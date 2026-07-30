@@ -1,53 +1,133 @@
-﻿# Bundle Builder UI
+Bundle Builder
 
-A React + Vite prototype for a 4-step bundle builder with a live review panel.
+A React-based Bundle Builder application that allows users to create a custom bundle by selecting products through a multi-step interface. The project focuses on providing a clean, responsive, and intuitive user experience while keeping the code modular and maintainable.
 
-## What’s included
+---
 
-- Multi-step accordion builder
-- Product cards with optional discount badges
-- Variant selection with per-variant quantities
-- Quantity steppers on cards and in the review panel (kept in sync)
-- Live review panel with grouped categories and totals
-- Client-side persistence using `localStorage`
-- Data-driven product JSON source in `src/data/products.json`
+ Tech Stack
 
-## Run instructions
+* React
+* Vite
+* JavaScript (ES6+)
+* CSS
+* JSON (Local Data)
 
-1. Install dependencies:
+---
+
+ Features
+
+* Multi-step bundle building workflow
+* Product selection with dynamic updates
+* Local JSON data integration
+* Responsive user interface
+* Modular React component architecture
+* Fast development using Vite
+
+---
+
+ 📁 Project Structure
+
+```text
+bundle-builder/
+│── public/
+│── src/
+│   ├── components/
+│   ├── data/
+│   ├── assets/
+│   ├── App.jsx
+│   └── main.jsx
+│── package.json
+│── package-lock.json
+│── vite.config.js
+│── README.md
+```
+
+---
+
+ 📦 Installation
+
+Clone the repository:
+
+```bash
+git clone https://github.com/Hima93511/bundle-builder.git
+```
+
+Navigate to the project folder:
+
+```bash
+cd bundle-builder
+```
+
+Install dependencies:
 
 ```bash
 npm install
 ```
 
-2. Start development server:
+Start the development server:
 
 ```bash
 npm run dev
 ```
 
-3. Build for production:
+The application will be available at:
+
+```
+http://localhost:5173
+```
+
+---
+
+ 🏗️ Build for Production
 
 ```bash
 npm run build
 ```
 
-4. Preview the production build:
+Preview the production build:
 
 ```bash
 npm run preview
 ```
 
-## Notes
+---
 
-- The app loads seed state from the JSON data and restores saved configuration from `localStorage`.
-- `Save my system for later` persists the current bundle state.
-- `Checkout` is a placeholder action and displays a confirmation alert.
-- Images are served from `public/images` and referenced by JSON data.
+ 📊 Data Source
 
-## Decisions / tradeoffs
+The application uses local JSON data to populate products and bundle options. No external API or backend service is required.
 
-- The implementation is intentionally data-driven, rendering product cards from JSON instead of hardcoding markup.
-- A lightweight persistence layer stores the entire bundle state to `localStorage`.
-- The UI uses simple SVG asset placeholders for product illustration while matching the design’s layout and spacing.
-- No backend is provided; data is loaded from a local JSON file as required.
+---
+
+ Design Decisions
+
+* Used React functional components for better readability and maintainability.
+* Kept product data in local JSON to simplify development and avoid backend dependencies.
+* Structured the project into reusable components.
+* Focused on a clean and responsive user interface.
+
+---
+
+ Trade-offs
+
+* Product data is static and stored locally.
+* No backend or database integration.
+* User selections are not persisted after refreshing the page.
+
+---
+
+ Future Improvements
+
+* Backend API integration
+* Database support
+* User authentication
+* Save and restore bundle selections
+* Improved validation and error handling
+* Unit and integration testing
+
+---
+
+ Author
+
+Himanshu Garg
+
+GitHub: https://github.com/Hima93511
