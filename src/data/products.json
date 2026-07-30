@@ -1,0 +1,146 @@
+{
+  "steps": [
+    {
+      "id": 1,
+      "title": "Choose your cameras",
+      "key": "cameras",
+      "products": [
+        {
+          "id": "wyze-cam-v4",
+          "title": "Wyze Cam v4",
+          "description": "1080p color night vision with motion detection",
+          "badge": "Save 22%",
+          "image": "/images/wyze-cam-v4.svg",
+          "compareAt": 129.99,
+          "price": 99.99,
+          "variants": [
+            { "id": "white", "label": "White", "swatch": "#E0E7FF" },
+            { "id": "black", "label": "Black", "swatch": "#1F2937" }
+          ]
+        },
+        {
+          "id": "wyze-cam-pan-v3",
+          "title": "Wyze Cam Pan v3",
+          "description": "Smart 360° pan and tilt camera with 2K clarity",
+          "image": "/images/wyze-cam-pan-v3.svg",
+          "compareAt": 149.99,
+          "price": 129.99,
+          "variants": [
+            { "id": "default", "label": "Standard" }
+          ]
+        },
+        {
+          "id": "wyze-cam-floodlight-v2",
+          "title": "Wyze Cam Floodlight v2",
+          "description": "Built-in floodlight and motion alerts for outdoor coverage",
+          "image": "/images/wyze-cam-floodlight-v2.svg",
+          "compareAt": 129.99,
+          "price": 109.99,
+          "variants": [
+            { "id": "default", "label": "Standard" }
+          ]
+        },
+        {
+          "id": "wyze-doorbell-wireless",
+          "title": "Wyze Doorbell Wireless",
+          "description": "Battery-powered doorbell with motion detection and quick alerts",
+          "image": "/images/wyze-doorbell-wireless.svg",
+          "compareAt": 99.99,
+          "price": 79.99,
+          "variants": [
+            { "id": "default", "label": "Standard" }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "title": "Choose your plan",
+      "key": "plan",
+      "products": [
+        {
+          "id": "cam-unlimited",
+          "title": "Cam Unlimited",
+          "description": "Unlimited cameras, secure storage, and smart alerts.",
+          "image": "/images/cam-unlimited.svg",
+          "compareAt": 12.99,
+          "price": 7.99,
+          "variants": [
+            { "id": "default", "label": "Monthly" }
+          ]
+        },
+        {
+          "id": "earth-protect",
+          "title": "Earth Protect",
+          "description": "Extra protection for your system and 24/7 support.",
+          "image": "/images/earth-protect.svg",
+          "compareAt": 5.99,
+          "price": 3.99,
+          "variants": [
+            { "id": "default", "label": "Monthly" }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "title": "Choose your sensors",
+      "key": "sensors",
+      "products": [
+        {
+          "id": "wyze-sense-motion-sensor",
+          "title": "Wyze Sense Motion Sensor",
+          "description": "Compact motion sensor for indoor monitoring.",
+          "image": "/images/wyze-sense-motion-sensor.svg",
+          "compareAt": 24.99,
+          "price": 19.99,
+          "variants": [
+            { "id": "default", "label": "Single" }
+          ]
+        },
+        {
+          "id": "wyze-sense-hub",
+          "title": "Wyze Sense Hub",
+          "description": "Connect and manage all your Wyze sensors.",
+          "image": "/images/wyze-sense-hub.svg",
+          "compareAt": 39.99,
+          "price": 29.99,
+          "variants": [
+            { "id": "default", "label": "Standard" }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "title": "Add extra protection",
+      "key": "accessories",
+      "products": [
+        {
+          "id": "wyze-battery-cam-pro",
+          "title": "Wyze Battery Cam Pro",
+          "description": "Wireless, weatherproof, and long-lasting battery camera.",
+          "badge": "Save 30%",
+          "image": "/images/wyze-battery-cam-pro.svg",
+          "compareAt": 159.99,
+          "price": 109.99,
+          "variants": [
+            { "id": "black", "label": "Black", "swatch": "#111827" },
+            { "id": "white", "label": "White", "swatch": "#f8fafc" }
+          ]
+        },
+        {
+          "id": "wyze-smart-plug",
+          "title": "Wyze Smart Plug",
+          "description": "Control devices from anywhere with voice integration.",
+          "image": "/images/wyze-smart-plug.svg",
+          "compareAt": 19.99,
+          "price": 14.99,
+          "variants": [
+            { "id": "default", "label": "Standard" }
+          ]
+        }
+      ]
+    }
+  ]
+}
